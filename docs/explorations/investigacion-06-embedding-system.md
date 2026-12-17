@@ -216,7 +216,7 @@ async def status() -> dict:
 ## 9. Referencias
 
 - https://ollama.com/blog/embedding-models (modelos oficiales Ollama)
-- https://github.com/cheahjs/free-llm-api-resources (free APIs)
+- https://github.com/mnfst/awesome-free-llm-apis (free APIs)
 - https://build.nvidia.com/explore/discover (NVIDIA NIM)
 - https://ollama.com/library/mxbai-embed-large (modelo recomendado)
 - MTEB Leaderboard: https://huggingface.co/spaces/mteb/leaderboard
